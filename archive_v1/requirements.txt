@@ -1,0 +1,8 @@
+huggingface_hub
+pyttsx3
+requests
+torch
+tensorflow
+tf-keras
+cv2
+deepface
